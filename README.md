@@ -1,4 +1,4 @@
-# AI ARL Sandbox (Anonymous Release)
+# Stress-Testing Automatic Renewal Compliance with Neuro-Symbolic LLM Agents: Evidence from California’s ARL
 
 This repository contains an anonymized, runnable implementation of a neuro-symbolic simulation framework for stress-testing compliance with California Automatic Renewal Law (ARL)-style rules.
 
